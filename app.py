@@ -470,7 +470,7 @@ def health():
 init_db()
 
 if __name__ == "__main__":
-    host = os.getenv("VOICE_STUDIO_HOST", "127.0.0.1")
+    host = os.getenv("VOICE_STUDIO_HOST", "172.23.48.88")
     port = int(os.getenv("VOICE_STUDIO_PORT", "5000"))
     debug = os.getenv("VOICE_STUDIO_DEBUG", "0") == "1"
     app.run(host=host, port=port, debug=debug, threaded=True)
