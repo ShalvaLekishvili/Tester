@@ -1,0 +1,5 @@
+# install-linux.sh installs these explicitly so it can choose CUDA or CPU Torch wheels.
+torch==2.8.0
+torchaudio==2.8.0
+accelerate>=1.0
+huggingface-hub>=0.30

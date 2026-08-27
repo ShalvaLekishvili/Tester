@@ -1,0 +1,57 @@
+LOCAL VOICE STUDIO — START FROM ZERO
+====================================
+
+KALI / DEBIAN / UBUNTU
+
+1. Open a terminal in the extracted folder.
+
+2. Make the scripts executable:
+
+   chmod +x *.sh
+
+3. Install everything:
+
+   ./install-linux.sh
+
+4. Start the application:
+
+   ./start.sh
+
+5. The launcher will try to open your browser automatically.
+   If it does not, open:
+
+   http://127.0.0.1:5000
+
+GEORGIAN
+
+Choose:
+  Language: ქართული — Georgian
+  Engine: OmniVoice Georgian
+  Gender: Male or Female
+
+The six app presets use only OmniVoice-supported Voice Design attributes.
+
+Male:
+  Giorgi -> male, middle-aged, moderate pitch
+  Dato   -> male, middle-aged, low pitch
+  Luka   -> male, young adult, moderate pitch
+
+Female:
+  Nino   -> female, middle-aged, moderate pitch
+  Mariam -> female, young adult, moderate pitch
+  Ana    -> female, middle-aged, low pitch
+
+FIRST MODEL DOWNLOAD
+
+The software itself is installed locally and uses no paid API.
+The first time you use a model, its model weights may need to download.
+To pre-download Georgian models before starting:
+
+   ./download-models.sh
+
+After model files are cached, they are reused locally.
+
+NO API KEYS / NO CREDITS
+
+This application does not require JSON2Video, ElevenLabs, Azure, or another
+metered TTS provider.
